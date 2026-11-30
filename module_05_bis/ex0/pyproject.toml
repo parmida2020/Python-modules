@@ -1,0 +1,15 @@
+[tool.poetry]
+name = "ex0"
+version = "0.1.0"
+description = "Laboratory reagents for the alchemy project"
+authors = ["ppourraj <ppourraj@student.42lisboa.com>"]
+package-mode = false
+
+[tool.poetry.dependencies]
+python = "^3.10"
+pandas = "^2.1.0"
+numpy = "^1.25.0"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
