@@ -76,6 +76,8 @@ def main() -> None:
         display_contact(contact)
     except ValidationError as error:
         print(f"Unexpected error: {error}")
+    except AttributeError as e:
+        print(f"Invalid input: {e}")
 
     print()
     print("=" * 40)
@@ -95,6 +97,8 @@ def main() -> None:
         for detail in error.errors():
             # Pydantic adds this prefix to our own ValueError messages
             print(detail["msg"].removeprefix("Value error, "))
+    except AttributeError as e:
+        print(f"Invalid input: {e}")
 
 
 if __name__ == "__main__":

@@ -119,6 +119,8 @@ def main() -> None:
         print("Expected validation error:")
         for detail in error.errors():
             print(detail["msg"].removeprefix("Value error, "))
+    except AttributeError as e:
+        print(f"Invalid input: {e}")
 
 
 if __name__ == "__main__":
