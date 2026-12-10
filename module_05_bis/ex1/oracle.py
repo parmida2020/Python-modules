@@ -32,7 +32,7 @@ if __name__ == "__main__":
         sys.exit(1)
 
     print("ORACLE STATUS: Reading the Matrix...\n")
-    if dict_conf_var["MATRIX_MODE"] == "development" "production":
+    if dict_conf_var["MATRIX_MODE"] == "development":
         print("Configuration loaded:")
         print("Mode:", dict_conf_var["MATRIX_MODE"])
         print("Database: Connected to local instance")
